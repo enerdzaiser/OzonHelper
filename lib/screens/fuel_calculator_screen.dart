@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../models/fuel_history_model.dart';
 import '../services/database_service.dart';
 import '../services/settings_service.dart';
@@ -114,6 +114,7 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
 
   Future<void> _calculate() async {
     await _saveConsumption();
+    if (!mounted) return;
 
     final init = double.tryParse(_initialMileage.text.replaceAll(',', '.'));
     final fin = double.tryParse(_finalMileage.text.replaceAll(',', '.'));

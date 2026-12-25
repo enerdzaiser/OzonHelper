@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'fuel_calculator_screen.dart';
 import 'car_acceptance_screen.dart';
 import 'qr_codes_screen.dart';
@@ -30,7 +30,7 @@ class _MainScreenState extends State<MainScreen> {
         selectedIndex: _index,
         onDestinationSelected: (i) => setState(() => _index = i),
         backgroundColor: Colors.white,
-        indicatorColor: const Color(0xFF005BFF).withOpacity(0.15),
+        indicatorColor: const Color(0xFF005BFF).withValues(alpha: 0.15),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.calculate_outlined),

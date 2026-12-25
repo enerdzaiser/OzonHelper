@@ -1,17 +1,62 @@
-# ozon_helper
+# Ozon Helper
 
-A new Flutter project.
+Flutter-приложение (Android) — помощник курьера Ozon.
 
-## Getting Started
+## Возможности
 
-This project is a starting point for a Flutter application.
+- **Калькулятор топлива** — расчёт расхода на маршрут по пробегу и расходу л/100 км, учёт топлива в баке, нескольких заправок и добавочных литров. История расчётов с редактированием и удалением; расход по умолчанию сохраняется в настройках.
+- **Приёмка машины** — чек-лист осмотра автомобиля, пробег, уровень топлива и заметки. Итог сохраняется в историю, записи можно просматривать и удалять.
+- **QR-коды** — распознавание QR из галереи или по фото, сохранение, показ и копирование кодов.
+- **Аккаунты** — список ФИО/телефон/тип/заметка, копирование телефона в буфер обмена.
 
-A few resources to get you started if this is your first Flutter project:
+## Стек
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter, Material 3
+- `sqflite` — локальная база SQLite (`ozon_helper.db`, версия схемы 4)
+- `shared_preferences` — настройки
+- `image_picker`, `mobile_scanner`, `qr_flutter` — работа с QR
+- Android (Gradle Kotlin DSL, `applicationId com.ozonhelper.app`)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Структура проекта
+
+```
+lib/
+  main.dart
+  models/          # модели данных
+  screens/         # экраны приложения
+  services/        # база данных и настройки
+test/              # unit-тесты моделей и настроек
+android/           # Android-конфигурация
+assets/            # иконки
+```
+
+## Запуск
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Тесты и анализ
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Сборка release (Android)
+
+Для подписи создайте `android/key.properties` (файл добавлен в `.gitignore`):
+
+```properties
+storePassword=...
+keyPassword=...
+keyAlias=...
+storeFile=...
+```
+
+`storeFile` — путь к keystore (относительно `android/app` или абсолютный). Если `android/key.properties` отсутствует, release-сборка подписывается debug-ключом.
+
+```bash
+flutter build apk --release
+```
