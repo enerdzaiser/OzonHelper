@@ -1,6 +1,6 @@
-# Ozon Helper
+# Помощник авто курьера
 
-Flutter-приложение (Android) — помощник курьера Ozon.
+Flutter-приложение (Android) для водителей и курьеров: учёт топлива, приёмка автомобиля, QR-коды и контакты.
 
 ## Возможности
 
@@ -9,13 +9,17 @@ Flutter-приложение (Android) — помощник курьера Ozon.
 - **QR-коды** — распознавание QR из галереи или по фото, сохранение, показ и копирование кодов.
 - **Аккаунты** — список ФИО/телефон/тип/заметка, копирование телефона в буфер обмена.
 
+## Конфиденциальность
+
+Все данные хранятся только локально на устройстве (SQLite и SharedPreferences). Приложение не использует сеть, рекламу и аналитику, системное резервное копирование отключено. Политика конфиденциальности доступна в приложении и в [`docs/privacy_policy.md`](docs/privacy_policy.md).
+
 ## Стек
 
-- Flutter, Material 3
-- `sqflite` — локальная база SQLite (`ozon_helper.db`, версия схемы 4)
+- Flutter, Material 3 (`material_ui`)
+- `sqflite` — локальная база SQLite (`courier_helper.db`, версия схемы 4)
 - `shared_preferences` — настройки
 - `image_picker`, `mobile_scanner`, `qr_flutter` — работа с QR
-- Android (Gradle Kotlin DSL, `applicationId com.ozonhelper.app`)
+- Android (Gradle Kotlin DSL, `applicationId com.gagarinsk.courierhelper`)
 
 ## Структура проекта
 
@@ -26,6 +30,7 @@ lib/
   screens/         # экраны приложения
   services/        # база данных и настройки
 test/              # unit-тесты моделей и настроек
+docs/              # политика конфиденциальности и чек-лист публикации
 android/           # Android-конфигурация
 assets/            # иконки
 ```
@@ -59,4 +64,7 @@ storeFile=...
 
 ```bash
 flutter build apk --release
+flutter build appbundle --release
 ```
+
+Перед публикацией см. [`docs/publication_checklist.md`](docs/publication_checklist.md).

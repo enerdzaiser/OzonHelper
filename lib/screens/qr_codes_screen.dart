@@ -121,7 +121,7 @@ class _QrCodesScreenState extends State<QrCodesScreen> {
                 controller: controller,
                 autofocus: true,
                 decoration: const InputDecoration(
-                  hintText: 'Например: Сетка склад 1',
+                  hintText: 'Например: QR склада 1',
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -209,8 +209,8 @@ class _QrCodesScreenState extends State<QrCodesScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('QR сетки'),
-        backgroundColor: const Color(0xFF005BFF),
+        title: const Text('QR-коды'),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
       ),
       body: _loading
@@ -317,7 +317,7 @@ class _QrCodesScreenState extends State<QrCodesScreen> {
                 ),
       floatingActionButton: FloatingActionButton(
         onPressed: _processing ? null : _showSourcePicker,
-        backgroundColor: const Color(0xFF005BFF),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
         child: _processing
             ? const SizedBox(

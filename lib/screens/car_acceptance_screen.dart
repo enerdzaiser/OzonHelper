@@ -294,7 +294,7 @@ class _CarAcceptanceScreenState extends State<CarAcceptanceScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Приёмка машины'),
-        backgroundColor: const Color(0xFF005BFF),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
         actions: [
           IconButton(
@@ -340,7 +340,7 @@ class _CarAcceptanceScreenState extends State<CarAcceptanceScreen> {
                   onChanged: (value) {
                     setState(() => _checks[key] = value ?? false);
                   },
-                  activeColor: const Color(0xFF005BFF),
+                  activeColor: const Color(0xFF00695C),
                 ),
               )),
           const SizedBox(height: 16),
@@ -370,7 +370,7 @@ class _CarAcceptanceScreenState extends State<CarAcceptanceScreen> {
                 : const Icon(Icons.save),
             label: const Text('Сохранить итог'),
             style: ElevatedButton.styleFrom(
-              backgroundColor: const Color(0xFF005BFF),
+              backgroundColor: const Color(0xFF00695C),
               foregroundColor: Colors.white,
               minimumSize: const Size.fromHeight(50),
             ),

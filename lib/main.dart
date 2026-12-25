@@ -2,20 +2,20 @@ import 'package:material_ui/material_ui.dart';
 import 'screens/main_screen.dart';
 
 void main() {
-  runApp(const OzonHelperApp());
+  runApp(const CourierHelperApp());
 }
 
-class OzonHelperApp extends StatelessWidget {
-  const OzonHelperApp({super.key});
+class CourierHelperApp extends StatelessWidget {
+  const CourierHelperApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Ozon Хелпер',
+      title: 'Помощник авто курьера',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF005BFF),
+          seedColor: const Color(0xFF00695C),
           brightness: Brightness.light,
         ),
         useMaterial3: true,

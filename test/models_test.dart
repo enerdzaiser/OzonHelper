@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ozon_helper/models/account_model.dart';
-import 'package:ozon_helper/models/car_acceptance_model.dart';
-import 'package:ozon_helper/models/fuel_history_model.dart';
-import 'package:ozon_helper/models/qr_code_model.dart';
+import 'package:courier_helper/models/account_model.dart';
+import 'package:courier_helper/models/car_acceptance_model.dart';
+import 'package:courier_helper/models/fuel_history_model.dart';
+import 'package:courier_helper/models/qr_code_model.dart';
 
 void main() {
   group('QrCodeModel', () {

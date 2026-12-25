@@ -1,5 +1,5 @@
-name: ozon_helper
-description: Помощник курьера Ozon
+name: courier_helper
+description: Помощник авто курьера
 publish_to: 'none'
 version: 1.0.0+3
 
@@ -33,5 +33,5 @@ flutter_launcher_icons:
   ios: false
   image_path: "assets/icon/icon.png"
   min_sdk_android: 21
-  adaptive_icon_background: "#005BFF"
+  adaptive_icon_background: "#00695C"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"

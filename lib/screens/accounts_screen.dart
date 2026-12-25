@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import '../models/account_model.dart';
 import '../services/database_service.dart';
+import 'privacy_policy_screen.dart';
 
 class AccountsScreen extends StatefulWidget {
   const AccountsScreen({super.key});
@@ -172,8 +173,22 @@ class _AccountsScreenState extends State<AccountsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Аккаунты'),
-        backgroundColor: const Color(0xFF005BFF),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.privacy_tip_outlined),
+            tooltip: 'Политика конфиденциальности',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const PrivacyPolicyScreen(),
+                ),
+              );
+            },
+          ),
+        ],
       ),
       body: _loading
           ? const Center(child: CircularProgressIndicator())
@@ -197,7 +212,7 @@ class _AccountsScreenState extends State<AccountsScreen> {
                       child: ListTile(
                         leading: CircleAvatar(
                           backgroundColor: acc.type == 'ИП'
-                              ? const Color(0xFF005BFF)
+                              ? const Color(0xFF00695C)
                               : Colors.orange,
                           child: Text(
                             acc.type,
@@ -252,7 +267,7 @@ class _AccountsScreenState extends State<AccountsScreen> {
                 ),
       floatingActionButton: FloatingActionButton(
         onPressed: _addAccount,
-        backgroundColor: const Color(0xFF005BFF),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
         child: const Icon(Icons.person_add),
       ),

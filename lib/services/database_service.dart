@@ -17,7 +17,7 @@ class DatabaseService {
 
   Future<Database> _initDatabase() async {
     final dbPath = await getDatabasesPath();
-    final path = join(dbPath, 'ozon_helper.db');
+    final path = join(dbPath, 'courier_helper.db');
     return await openDatabase(
       path,
       version: 4,

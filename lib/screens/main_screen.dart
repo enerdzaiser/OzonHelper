@@ -30,26 +30,26 @@ class _MainScreenState extends State<MainScreen> {
         selectedIndex: _index,
         onDestinationSelected: (i) => setState(() => _index = i),
         backgroundColor: Colors.white,
-        indicatorColor: const Color(0xFF005BFF).withValues(alpha: 0.15),
+        indicatorColor: const Color(0xFF00695C).withValues(alpha: 0.15),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.calculate_outlined),
-            selectedIcon: Icon(Icons.calculate, color: Color(0xFF005BFF)),
+            selectedIcon: Icon(Icons.calculate, color: Color(0xFF00695C)),
             label: 'Калькулятор',
           ),
           NavigationDestination(
             icon: Icon(Icons.directions_car_outlined),
-            selectedIcon: Icon(Icons.directions_car, color: Color(0xFF005BFF)),
+            selectedIcon: Icon(Icons.directions_car, color: Color(0xFF00695C)),
             label: 'Приёмка',
           ),
           NavigationDestination(
             icon: Icon(Icons.qr_code_2_outlined),
-            selectedIcon: Icon(Icons.qr_code_2, color: Color(0xFF005BFF)),
-            label: 'Сетки',
+            selectedIcon: Icon(Icons.qr_code_2, color: Color(0xFF00695C)),
+            label: 'QR-коды',
           ),
           NavigationDestination(
             icon: Icon(Icons.person_outline),
-            selectedIcon: Icon(Icons.person, color: Color(0xFF005BFF)),
+            selectedIcon: Icon(Icons.person, color: Color(0xFF00695C)),
             label: 'Аккаунты',
           ),
         ],

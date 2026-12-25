@@ -273,7 +273,7 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Калькулятор топлива'),
-        backgroundColor: const Color(0xFF005BFF),
+        backgroundColor: const Color(0xFF00695C),
         foregroundColor: Colors.white,
         actions: [
           IconButton(
@@ -382,7 +382,7 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
                 child: ListTile(
                   dense: true,
                   leading: const Icon(Icons.local_gas_station,
-                      color: Color(0xFF005BFF)),
+                      color: Color(0xFF00695C)),
                   title: Text('${_refuelings[i].toStringAsFixed(1)} л'),
                   trailing: IconButton(
                     icon: const Icon(Icons.delete_outline, color: Colors.red),
@@ -397,7 +397,7 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
             icon: const Icon(Icons.calculate),
             label: const Text('Рассчитать'),
             style: ElevatedButton.styleFrom(
-              backgroundColor: const Color(0xFF005BFF),
+              backgroundColor: const Color(0xFF00695C),
               foregroundColor: Colors.white,
               minimumSize: const Size.fromHeight(50),
             ),
@@ -418,19 +418,19 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
       padding: const EdgeInsets.all(12),
       margin: const EdgeInsets.only(bottom: 16),
       decoration: BoxDecoration(
-        color: Colors.blue.shade50,
+        color: Colors.teal.shade50,
         borderRadius: BorderRadius.circular(8),
-        border: Border.all(color: const Color(0xFF005BFF)),
+        border: Border.all(color: const Color(0xFF00695C)),
       ),
       child: Row(
         children: [
-          const Icon(Icons.edit, color: Color(0xFF005BFF)),
+          const Icon(Icons.edit, color: Color(0xFF00695C)),
           const SizedBox(width: 8),
           const Expanded(
             child: Text(
               'Редактирование записи',
               style: TextStyle(
-                  color: Color(0xFF005BFF), fontWeight: FontWeight.w600),
+                  color: Color(0xFF00695C), fontWeight: FontWeight.w600),
             ),
           ),
           TextButton(
@@ -510,11 +510,11 @@ class _FuelCalculatorScreenState extends State<FuelCalculatorScreen> {
         final isPositive = h.balance >= 0;
         final isEditing = _editingId == h.id;
         return Card(
-          color: isEditing ? Colors.blue.shade50 : null,
+          color: isEditing ? Colors.teal.shade50 : null,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
             side: isEditing
-                ? const BorderSide(color: Color(0xFF005BFF), width: 2)
+                ? const BorderSide(color: Color(0xFF00695C), width: 2)
                 : BorderSide.none,
           ),
           child: InkWell(
